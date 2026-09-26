@@ -1,14 +1,38 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
+import {
+  Lato,
+  Merriweather,
+  Roboto,
+  Roboto_Condensed,
+  Roboto_Slab,
+} from "next/font/google";
+import "@todayscarolinian/ui/globals.css";
 import "./globals.css";
 
-const geistSans = localFont({
-  src: "./fonts/GeistVF.woff",
-  variable: "--font-geist-sans",
+const roboto = Roboto({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-roboto",
 });
-const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
-  variable: "--font-geist-mono",
+const robotoCondensed = Roboto_Condensed({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-roboto-condensed",
+});
+const robotoSlab = Roboto_Slab({
+  subsets: ["latin"],
+  variable: "--font-roboto-slab",
+});
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-merriweather",
+});
+const lato = Lato({
+  subsets: ["latin"],
+  weight: ["100", "300", "400", "700", "900"],
+  style: ["normal", "italic"],
+  variable: "--font-lato",
 });
 
 export const metadata: Metadata = {
@@ -22,10 +46,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
-      </body>
+    <html
+      lang="en"
+      className={`${roboto.variable} ${robotoCondensed.variable} ${robotoSlab.variable} ${merriweather.variable} ${lato.variable}`}
+    >
+      <body>{children}</body>
     </html>
   );
 }

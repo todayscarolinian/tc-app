@@ -6,9 +6,11 @@
     "dev": "turbo run dev",
     "lint": "turbo run lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types"
+    "typecheck": "turbo run check-types",
+    "prepare": "npx lefthook install"
   },
   "devDependencies": {
+    "lefthook": "^2.1.14",
     "prettier": "3.9.6",
     "turbo": "^2.11.3",
     "typescript": "7.0.2"

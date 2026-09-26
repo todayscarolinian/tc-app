@@ -1,0 +1,80 @@
+/*
+ * Today's Carolinian brand tokens.
+ * Source: TC Brand Book — TC Colors (pp. 1–2), TC Typeface (pp. 3–4),
+ * Language & Copy / Magazine Contents (pp. 5, 9–10).
+ */
+
+/*
+ * Palette — Pantone CMYK Coated tints, sorted light → dark onto 100–900.
+ * The brand colors are the darkest tint in each scale, so both defaults are 900.
+ * `static` keeps every shade emitted as a CSS variable, even if unused.
+ */
+@theme static {
+  /* Neutrals — Pantone 179 */
+  --color-tc-gray-100: #f2f1f0; /* P 179-1 C */
+  --color-tc-gray-200: #cdcdcd; /* P 179-3 C */
+  --color-tc-gray-300: #a5a5a6; /* P 179-6 C */
+  --color-tc-gray-400: #808182; /* P 179-9 C */
+  --color-tc-gray-500: #656667; /* P 179-11 C */
+  --color-tc-gray-600: #565657; /* P 179-13 C */
+  --color-tc-gray-700: #474647; /* P 179-14 C */
+  --color-tc-gray-800: #363434; /* P 179-15 C */
+  --color-tc-gray-900: #2d2a29; /* P 179-16 C — TC Black */
+
+  /* Reds — Pantone 48 */
+  --color-tc-red-100: #f3dfd5; /* P 48-1 C */
+  --color-tc-red-200: #e8a182; /* P 48-4 C */
+  --color-tc-red-300: #d88f74; /* P 48-10 C */
+  --color-tc-red-400: #dd6754; /* P 48-6 C */
+  --color-tc-red-500: #d9453c; /* P 48-7 C */
+  --color-tc-red-600: #d62e2f; /* P 48-8 C (vivid, no black) */
+  --color-tc-red-700: #c74f41; /* P 48-14 C */
+  --color-tc-red-800: #c23a36; /* P 48-15 C */
+  --color-tc-red-900: #c0302d; /* P 48-16 C — TC Red */
+
+  /* Defaults */
+  --color-tc-red: var(--color-tc-red-900);
+  --color-tc-black: var(--color-tc-gray-900);
+}
+
+/*
+ * Typefaces — loaded per app with next/font/google, which sets these
+ * variables on <html>. Headlines may use any family; body is Roboto,
+ * bylines and story splashes are Merriweather Italic.
+ */
+@theme inline {
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-merriweather), ui-serif, Georgia, serif;
+  --font-condensed: var(--font-roboto-condensed), ui-sans-serif, sans-serif;
+  --font-slab: var(--font-roboto-slab), ui-serif, serif;
+  --font-display: var(--font-lato), ui-sans-serif, sans-serif;
+}
+
+/*
+ * Type scale — web sizes for screens, print sizes straight from the book.
+ * Headline sizes are minimums.
+ */
+@theme {
+  --text-body: 1rem;
+  --text-body--line-height: 1.5;
+  --text-byline: 1.125rem;
+  --text-byline--line-height: 1.4;
+  --text-splash: 1.125rem;
+  --text-splash--line-height: 1.4;
+  --text-headline: 1.5rem;
+  --text-headline--line-height: 1.2;
+
+  --text-print-body: 9pt;
+  --text-print-byline: 11pt;
+  --text-print-splash: 11pt;
+  --text-print-headline: 18pt;
+}
+
+/* Roles the book marks as "strictly" Merriweather Italic */
+@utility byline {
+  @apply font-serif text-byline italic;
+}
+
+@utility splash {
+  @apply font-serif text-splash italic;
+}
