@@ -55,7 +55,8 @@ export class FirestoreArticleRepository implements ArticleRepository {
       .where("slug", "==", slug)
       .limit(1)
       .get();
-    return snap.empty ? null : toDomainArticle(snap.docs[0]);
+    const [first] = snap.docs;
+    return first ? toDomainArticle(first) : null;
   }
 
   async findPublishedBySlug(slug: string): Promise<Article | null> {

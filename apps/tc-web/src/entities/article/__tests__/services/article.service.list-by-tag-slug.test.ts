@@ -47,7 +47,7 @@ describe("articleService.listByTag", () => {
     const results = await service.listByTagSlug("tuition");
 
     expect(results).toHaveLength(1);
-    expect(results[0].slug).toBe("published-with-tag");
+    expect(results[0]?.slug).toBe("published-with-tag");
   });
 
   it("matches articles carrying the tag among multiple tagSlugs", async () => {

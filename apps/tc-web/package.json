@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "oxlint --type-aware --deny-warnings",
-    "check-types": "tsc --noEmit",
+    "check-types": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
     "ga4:test-query": "tsx --env-file=.env scripts/ga4-test-query.ts"
@@ -49,6 +49,7 @@
     "@tailwindcss/postcss": "^4.3.3",
     "@tanstack/react-query-devtools": "^5.62.0",
     "@todayscarolinian/oxlint-config": "*",
+    "@todayscarolinian/typescript-config": "*",
     "@types/node": "26.4.1",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",

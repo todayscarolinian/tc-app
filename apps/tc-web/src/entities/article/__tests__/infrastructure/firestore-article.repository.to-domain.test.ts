@@ -94,8 +94,8 @@ describe("FirestoreArticleRepository field mapping", () => {
 
     const [article] = await repo.listPublished();
 
-    expect(article.publishAt).toBeInstanceOf(Date);
-    expect(article.publishAt?.getTime()).toBe(SCHEDULED_FOR.getTime());
+    expect(article?.publishAt).toBeInstanceOf(Date);
+    expect(article?.publishAt?.getTime()).toBe(SCHEDULED_FOR.getTime());
   });
 
   it("resolves a missing publishAt to null instead of leaving it undefined", async () => {
@@ -103,6 +103,7 @@ describe("FirestoreArticleRepository field mapping", () => {
 
     const [article] = await repo.listPublished();
 
-    expect(article.publishAt).toBeNull();
+    expect(article).toBeDefined();
+    expect(article?.publishAt).toBeNull();
   });
 });
