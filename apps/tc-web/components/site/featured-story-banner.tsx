@@ -15,7 +15,7 @@ export function FeaturedStoryBanner({
   return (
     <Link href={`/article/${article.slug}`} className="group block">
       {featured && (
-        <p className="font-utility mb-3 text-xs font-bold tracking-[0.14em] text-brand uppercase">
+        <p className="font-condensed mb-3 text-xs font-bold tracking-[0.14em] text-primary uppercase">
           Featured
         </p>
       )}
@@ -27,12 +27,12 @@ export function FeaturedStoryBanner({
         alt={article.coverImageAlt}
       />
       {article.caption && (
-        <p className="font-utility mt-2 text-xs text-muted-foreground">
+        <p className="font-condensed mt-2 text-xs text-muted-foreground">
           {article.caption}
         </p>
       )}
       <div className="mt-4">
-        <span className="tc-kicker text-brand">
+        <span className="tc-kicker text-primary">
           {getSectionName(article.sectionSlug)}
         </span>
         <h1 className="font-display mt-2 text-[2.6rem] leading-[3rem] font-extrabold text-balance text-foreground group-hover:underline">
@@ -41,7 +41,7 @@ export function FeaturedStoryBanner({
         <p className="mt-3 max-w-xl text-lg leading-7 text-text-secondary">
           {article.dek}
         </p>
-        <span className="font-utility mt-3 block text-xs font-medium text-muted-foreground">
+        <span className="font-condensed mt-3 block text-xs font-medium text-muted-foreground">
           By {article.authorName} · {formatDisplayDate(article.publishedAt)} ·{" "}
           {formatReadTime(article.readTimeMinutes)}
         </span>

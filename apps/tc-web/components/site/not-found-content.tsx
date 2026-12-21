@@ -5,8 +5,8 @@ import { Button } from "@/components/ui/button";
 export function NotFoundContent() {
   return (
     <div className="mx-auto flex max-w-6xl flex-col items-center px-4 py-24 text-center sm:px-6 lg:px-8">
-      <Newspaper className="mb-4 text-brand" size={40} strokeWidth={1.5} />
-      <span className="tc-kicker text-brand">404</span>
+      <Newspaper className="mb-4 text-primary" size={40} strokeWidth={1.5} />
+      <span className="tc-kicker text-primary">404</span>
       <h1 className="font-display mt-2 text-4xl font-extrabold text-foreground">
         This page didn&apos;t make the paper
       </h1>

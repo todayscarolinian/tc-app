@@ -15,7 +15,7 @@ export function RecentStoriesRail() {
     <Card size="sm" className="gap-0 py-0">
       <CardHeader className="border-b border-border py-4">
         <CardTitle>Recent stories</CardTitle>
-        <p className="font-utility text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+        <p className="font-condensed text-xs font-semibold tracking-wide text-muted-foreground uppercase">
           Latest published
         </p>
       </CardHeader>

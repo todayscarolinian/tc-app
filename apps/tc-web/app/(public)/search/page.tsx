@@ -32,7 +32,7 @@ export default async function SearchPage({ searchParams }: Props) {
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
       <div className="border-b border-border pb-8">
-        <span className="tc-kicker text-brand">Search</span>
+        <span className="tc-kicker text-primary">Search</span>
         <h1 className="font-display mt-2 text-4xl font-extrabold text-foreground">
           {query ? `Results for "${query}"` : "Search Today's Carolinian"}
         </h1>
@@ -49,7 +49,7 @@ export default async function SearchPage({ searchParams }: Props) {
           />
         </Form>
         {query && (
-          <p className="font-utility mt-3 text-sm text-muted-foreground">
+          <p className="font-condensed mt-3 text-sm text-muted-foreground">
             {articles.length} {articles.length === 1 ? "story" : "stories"}
           </p>
         )}

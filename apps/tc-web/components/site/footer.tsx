@@ -35,7 +35,7 @@ const TC_APPS = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-surface-inverse text-white">
+    <footer className="border-t border-border bg-tc-black text-white">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 sm:grid-cols-[280px_1fr]">
           <div>
@@ -52,7 +52,7 @@ export function Footer() {
           </div>
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
             <div>
-              <h5 className="font-utility mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
+              <h5 className="font-condensed mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
                 Sections
               </h5>
               <ul className="flex flex-col gap-2">
@@ -69,7 +69,7 @@ export function Footer() {
               </ul>
             </div>
             <div>
-              <h5 className="font-utility mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
+              <h5 className="font-condensed mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
                 The paper
               </h5>
               <ul className="flex flex-col gap-2">
@@ -93,7 +93,7 @@ export function Footer() {
               </ul>
             </div>
             <div>
-              <h5 className="font-utility mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
+              <h5 className="font-condensed mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
                 Also See
               </h5>
               <ul className="flex flex-col gap-2">
@@ -112,7 +112,7 @@ export function Footer() {
               </ul>
             </div>
             <div>
-              <h5 className="font-utility mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
+              <h5 className="font-condensed mb-3 text-xs font-semibold tracking-wide text-white/50 uppercase">
                 Follow
               </h5>
               <ul className="flex flex-col gap-2">

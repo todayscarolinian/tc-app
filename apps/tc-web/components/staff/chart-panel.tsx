@@ -17,7 +17,7 @@ export function ChartPanel({
         <div>
           <CardTitle>{title}</CardTitle>
           {subtitle && (
-            <p className="font-utility mt-0.5 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+            <p className="font-condensed mt-0.5 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
               {subtitle}
             </p>
           )}

@@ -27,7 +27,7 @@ export function ShareRow({ url }: ShareRowProps) {
 
   return (
     <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-border pt-6">
-      <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+      <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
         Share this story
       </span>
       {/* <Tooltip>
@@ -52,7 +52,7 @@ export function ShareRow({ url }: ShareRowProps) {
       </Tooltip> */}
       <button
         type="button"
-        className={cn(btn, copied && "border-brand text-brand")}
+        className={cn(btn, copied && "border-primary text-primary")}
         onClick={copyLink}
       >
         {copied ? <Check size={16} /> : <Link2 size={16} />}

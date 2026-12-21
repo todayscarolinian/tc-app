@@ -51,7 +51,7 @@ export default async function HomePage() {
           )}
 
           <aside>
-            <h2 className="font-utility border-b border-border pb-2 text-xs font-bold tracking-wide text-foreground uppercase">
+            <h2 className="font-condensed border-b border-border pb-2 text-xs font-bold tracking-wide text-foreground uppercase">
               {sidebarLabel}
             </h2>
             {sidebarStories.length === 0 ? (

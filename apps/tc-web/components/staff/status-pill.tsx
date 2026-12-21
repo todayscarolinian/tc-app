@@ -19,7 +19,7 @@ export function StatusPill({ status }: { status: ArticleStatus }) {
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-ui text-xs font-bold whitespace-nowrap",
+        "inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 font-sans text-xs font-bold whitespace-nowrap",
         PILL_CLASS[status],
       )}
     >

@@ -57,7 +57,7 @@ export function ArticleEditorHeader({
         placeholder="Untitled article"
         className="font-display min-w-0 flex-1 border-0 bg-transparent text-xl font-extrabold tracking-tight text-foreground outline-none placeholder:text-muted-foreground sm:text-2xl"
       />
-      <div className="hidden items-center gap-1.5 font-utility text-xs font-semibold tracking-wide text-muted-foreground uppercase md:flex">
+      <div className="hidden items-center gap-1.5 font-condensed text-xs font-semibold tracking-wide text-muted-foreground uppercase md:flex">
         <span
           className={cn("size-1.5 rounded-full", {
             "bg-success": autosaveStatus === "saved",

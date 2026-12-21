@@ -30,8 +30,8 @@ export function Nav() {
                 key={section.slug}
                 href={href}
                 className={cn(
-                  "font-ui border-b-2 border-transparent px-3 py-3 text-sm font-bold whitespace-nowrap text-foreground hover:text-brand",
-                  active && "border-brand text-brand",
+                  "font-sans border-b-2 border-transparent px-3 py-3 text-sm font-bold whitespace-nowrap text-foreground hover:text-primary",
+                  active && "border-primary text-primary",
                 )}
               >
                 {section.name}
@@ -43,7 +43,7 @@ export function Nav() {
         <Sheet>
           <SheetTrigger
             aria-label="All sections"
-            className="px-3 py-3 text-foreground hover:text-brand sm:hidden"
+            className="px-3 py-3 text-foreground hover:text-primary sm:hidden"
           >
             <Menu size={20} />
           </SheetTrigger>
@@ -76,8 +76,8 @@ export function Nav() {
                     key={section.slug}
                     render={<Link href={href} />}
                     className={cn(
-                      "font-ui rounded-md px-3 py-3 text-sm font-bold text-foreground hover:text-brand",
-                      active && "bg-surface text-brand",
+                      "font-sans rounded-md px-3 py-3 text-sm font-bold text-foreground hover:text-primary",
+                      active && "bg-surface text-primary",
                     )}
                   >
                     {section.name}

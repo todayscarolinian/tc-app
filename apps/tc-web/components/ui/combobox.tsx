@@ -253,7 +253,7 @@ function ComboboxChip({
       {showRemove && (
         <ComboboxPrimitive.ChipRemove
           render={<Button variant="ghost" size="icon-xs" />}
-          className="rounded-full -ml-1 opacity-100 hover:bg-brand"
+          className="rounded-full -ml-1 opacity-100 hover:bg-primary"
           data-slot="combobox-chip-remove"
         >
           <XIcon className="pointer-events-none" />

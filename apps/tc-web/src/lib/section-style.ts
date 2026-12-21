@@ -42,7 +42,10 @@ export function accentBgClass(accent: SectionInfo["accent"]) {
 
 export function kickerClassForSection(section: SectionName) {
   const info = SECTIONS.find((s) => s.name === section);
-  return cn("tc-kicker", info ? ACCENT_TEXT_CLASS[info.accent] : "text-brand");
+  return cn(
+    "tc-kicker",
+    info ? ACCENT_TEXT_CLASS[info.accent] : "text-primary",
+  );
 }
 
 const SECTION_ICON: Record<SectionName, LucideIcon> = {

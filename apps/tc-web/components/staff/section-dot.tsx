@@ -14,14 +14,14 @@ export function SectionDot({
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1.5 font-ui text-sm font-medium text-text-secondary whitespace-nowrap",
+        "inline-flex items-center gap-1.5 font-sans text-sm font-medium text-text-secondary whitespace-nowrap",
         className,
       )}
     >
       <span
         className={cn(
           "size-2 shrink-0 rounded-xs",
-          info ? accentBgClass(info.accent) : "bg-brand",
+          info ? accentBgClass(info.accent) : "bg-primary",
         )}
       />
       {section}

@@ -12,7 +12,7 @@ import type { PageviewPoint } from "@/src/lib/staff-data";
 const chartConfig = {
   views: {
     label: "Pageviews",
-    color: "var(--color-brand)",
+    color: "var(--primary)",
   },
 } satisfies ChartConfig;
 

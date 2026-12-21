@@ -31,17 +31,17 @@ export default async function AuthorPage({
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
       <div className="flex items-center gap-4 border-b border-border pb-8">
         <Avatar size="lg" className="size-16 text-lg">
-          <AvatarFallback className="bg-brand text-lg text-white">
+          <AvatarFallback className="bg-primary text-lg text-white">
             {lead.authorInitials}
           </AvatarFallback>
         </Avatar>
         <div>
-          <span className="tc-kicker text-brand">Author</span>
+          <span className="tc-kicker text-primary">Author</span>
           <h1 className="font-display mt-1 text-3xl font-extrabold text-foreground">
             {lead.authorName}
           </h1>
           {lead.authorRole && (
-            <p className="font-utility mt-1 text-sm text-muted-foreground">
+            <p className="font-condensed mt-1 text-sm text-muted-foreground">
               {lead.authorRole}
             </p>
           )}
@@ -60,7 +60,7 @@ export default async function AuthorPage({
           alt={lead.coverImageAlt}
         />
         <div>
-          <span className="tc-kicker text-brand">
+          <span className="tc-kicker text-primary">
             {getSectionName(lead.sectionSlug)}
           </span>
           <h2 className="font-display mt-2 text-2xl leading-8 font-bold text-foreground group-hover:underline">
@@ -69,7 +69,7 @@ export default async function AuthorPage({
           <p className="mt-2 text-base leading-6 text-text-secondary">
             {lead.dek}
           </p>
-          <span className="font-utility mt-3 block text-xs font-medium text-muted-foreground">
+          <span className="font-condensed mt-3 block text-xs font-medium text-muted-foreground">
             {formatDisplayDate(lead.publishedAt)} ·{" "}
             {formatReadTime(lead.readTimeMinutes)}
           </span>

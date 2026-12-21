@@ -182,10 +182,10 @@ export function MediaView() {
         {pendingFile && (
           <div className="flex flex-col gap-4 rounded-sm bg-card p-4 ring-1 ring-border">
             <div>
-              <p className="font-ui text-sm font-bold text-foreground">
+              <p className="font-sans text-sm font-bold text-foreground">
                 {pendingFile.name}
               </p>
-              <p className="font-utility text-xs text-muted-foreground">
+              <p className="font-condensed text-xs text-muted-foreground">
                 Add alt text before this file can be stored in the library.
               </p>
             </div>
@@ -223,7 +223,7 @@ export function MediaView() {
               </div>
             </div>
             <div className="flex flex-col gap-1.5">
-              <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+              <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
                 Tags
               </span>
               <TagInput tags={uploadTags} onChange={setUploadTags} />
@@ -251,7 +251,7 @@ export function MediaView() {
         <div className="grid gap-6 md:grid-cols-[180px_1fr]">
           <aside className="flex flex-col gap-6">
             <div>
-              <p className="font-utility mb-1.5 text-xs font-bold tracking-wide text-muted-foreground uppercase">
+              <p className="font-condensed mb-1.5 text-xs font-bold tracking-wide text-muted-foreground uppercase">
                 Folders
               </p>
               <div className="flex flex-col gap-0.5">
@@ -261,9 +261,9 @@ export function MediaView() {
                     type="button"
                     onClick={() => setFolder(name)}
                     className={cn(
-                      "flex items-center gap-2 rounded-sm px-2.5 py-1.5 text-left font-ui text-sm font-semibold text-text-secondary hover:bg-muted hover:text-foreground",
+                      "flex items-center gap-2 rounded-sm px-2.5 py-1.5 text-left font-sans text-sm font-semibold text-text-secondary hover:bg-muted hover:text-foreground",
                       folder === name &&
-                        "bg-brand/10 text-brand-strong hover:text-brand-strong",
+                        "bg-primary/10 text-tc-red hover:text-tc-red",
                     )}
                   >
                     <Images size={15} />
@@ -273,7 +273,7 @@ export function MediaView() {
               </div>
             </div>
             <div>
-              <p className="font-utility mb-1.5 text-xs font-bold tracking-wide text-muted-foreground uppercase">
+              <p className="font-condensed mb-1.5 text-xs font-bold tracking-wide text-muted-foreground uppercase">
                 Tags
               </p>
               <div className="flex flex-wrap gap-1.5">
@@ -285,9 +285,9 @@ export function MediaView() {
                       setTag((current) => (current === t.slug ? null : t.slug))
                     }
                     className={cn(
-                      "rounded-full px-2.5 py-1 font-utility text-xs font-semibold text-text-secondary ring-1 ring-border hover:text-foreground",
+                      "rounded-full px-2.5 py-1 font-condensed text-xs font-semibold text-text-secondary ring-1 ring-border hover:text-foreground",
                       tag === t.slug &&
-                        "bg-brand text-primary-foreground ring-0",
+                        "bg-primary text-primary-foreground ring-0",
                     )}
                   >
                     {t.name}
@@ -300,7 +300,7 @@ export function MediaView() {
           <div className="flex flex-col gap-4">
             {selected.size > 0 && (
               <div className="flex items-center gap-3 rounded-sm bg-foreground px-4 py-2.5 text-background">
-                <span className="font-ui text-sm font-bold">
+                <span className="font-sans text-sm font-bold">
                   {selected.size} selected
                 </span>
                 <span className="grow" />

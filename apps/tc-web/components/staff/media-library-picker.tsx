@@ -49,7 +49,7 @@ export function MediaLibraryPicker({
         </SheetHeader>
         <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-4">
           {isLoading ? (
-            <p className="font-ui text-sm text-muted-foreground">
+            <p className="font-sans text-sm text-muted-foreground">
               Loading library…
             </p>
           ) : !assets || assets.length === 0 ? (
@@ -77,7 +77,7 @@ export function MediaLibraryPicker({
                       onOpenChange(false);
                     }}
                     className={cn(
-                      "overflow-hidden rounded-sm bg-card text-left ring-1 ring-border hover:ring-brand",
+                      "overflow-hidden rounded-sm bg-card text-left ring-1 ring-border hover:ring-primary",
                       !attachable && "opacity-70",
                     )}
                   >
@@ -88,7 +88,7 @@ export function MediaLibraryPicker({
                       iconSize={22}
                     />
                     <div className="p-2">
-                      <p className="truncate font-ui text-xs font-bold">
+                      <p className="truncate font-sans text-xs font-bold">
                         {asset.name}
                       </p>
                       {!attachable && (

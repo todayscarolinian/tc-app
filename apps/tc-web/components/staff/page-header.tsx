@@ -24,7 +24,7 @@ export function PageHeader({
           {title}
         </h1>
         {subtitle && (
-          <p className="font-utility mt-0.5 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+          <p className="font-condensed mt-0.5 text-xs font-semibold tracking-wide text-muted-foreground uppercase">
             {subtitle}
           </p>
         )}
@@ -39,16 +39,16 @@ export function PageHeader({
           </div>
         ) : (
           <div className="text-right leading-tight">
-            <p className="font-ui text-sm font-bold text-foreground">
+            <p className="font-sans text-sm font-bold text-foreground">
               {user?.name}
             </p>
-            <p className="font-utility text-[11px] font-semibold tracking-wide text-muted-foreground uppercase">
+            <p className="font-condensed text-[11px] font-semibold tracking-wide text-muted-foreground uppercase">
               {user?.role}
             </p>
           </div>
         )}
         <Avatar size="sm">
-          <AvatarFallback className="bg-brand text-primary-foreground">
+          <AvatarFallback className="bg-primary text-primary-foreground">
             {isPending ? "" : user?.initials}
           </AvatarFallback>
         </Avatar>

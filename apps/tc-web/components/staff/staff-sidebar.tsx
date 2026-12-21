@@ -47,7 +47,7 @@ export function StaffSidebar() {
             <span className="font-display truncate text-sm font-extrabold tracking-tight text-sidebar-foreground">
               Today&rsquo;s Carolinian
             </span>
-            <span className="font-utility text-[10px] font-semibold tracking-wider text-sidebar-foreground/50 uppercase">
+            <span className="font-condensed text-[10px] font-semibold tracking-wider text-sidebar-foreground/50 uppercase">
               Newsroom CMS
             </span>
           </div>
@@ -106,7 +106,7 @@ export function StaffSidebar() {
                       <span className="truncate text-sm font-bold text-sidebar-foreground">
                         {user?.name}
                       </span>
-                      <span className="font-utility text-[11px] font-semibold tracking-wide text-sidebar-foreground/50 uppercase">
+                      <span className="font-condensed text-[11px] font-semibold tracking-wide text-sidebar-foreground/50 uppercase">
                         {user?.role}
                       </span>
                     </>

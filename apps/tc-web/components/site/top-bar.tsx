@@ -34,9 +34,9 @@ export function TopBar() {
   ][];
 
   return (
-    <div className="border-b border-border bg-surface-inverse text-white">
+    <div className="border-b border-border bg-tc-black text-white">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
-        <span className="font-utility text-xs font-medium tracking-wide text-white/70">
+        <span className="font-condensed text-xs font-medium tracking-wide text-white/70">
           {getTodayFormatted()} • {PUBLICATION.location}
         </span>
         <div className="flex items-center gap-4 text-white/70">

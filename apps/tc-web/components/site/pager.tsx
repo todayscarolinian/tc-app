@@ -48,13 +48,13 @@ export function Pager({
   const numberButtonClass = (active: boolean) =>
     cn(
       "flex size-9 items-center justify-center border border-border text-foreground",
-      active && "border-brand bg-brand text-white",
+      active && "border-primary bg-primary text-white",
     );
 
   return (
     <nav
       aria-label="Pagination"
-      className="mt-8 flex items-center justify-center gap-1 font-utility text-sm font-medium"
+      className="mt-8 flex items-center justify-center gap-1 font-condensed text-sm font-medium"
     >
       {currentPage > 1 ? (
         <Link

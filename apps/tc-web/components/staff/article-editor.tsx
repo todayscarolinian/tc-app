@@ -345,7 +345,7 @@ export function ArticleEditor({
         <div className="overflow-y-auto px-4 py-8 sm:px-8">
           <div className="mx-auto max-w-2xl">
             <EditorToolbar editor={editor} />
-            <p className="tc-kicker text-brand mb-2">{section}</p>
+            <p className="tc-kicker text-primary mb-2">{section}</p>
             <h1
               contentEditable
               suppressContentEditableWarning
@@ -362,10 +362,10 @@ export function ArticleEditor({
             </p>
 
             <div className="mb-1 flex flex-col gap-0.5">
-              <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+              <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
                 Description
               </span>
-              <p className="font-utility text-[11px] text-muted-foreground">
+              <p className="font-condensed text-[11px] text-muted-foreground">
                 A short excerpt shown on previews
               </p>
             </div>
@@ -378,10 +378,10 @@ export function ArticleEditor({
             />
 
             <div className="mb-1 flex flex-col gap-0.5 border-t border-border pt-5">
-              <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+              <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
                 Article body
               </span>
-              <p className="font-utility text-[11px] text-muted-foreground">
+              <p className="font-condensed text-[11px] text-muted-foreground">
                 The full article story
               </p>
             </div>

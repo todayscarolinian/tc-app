@@ -87,7 +87,7 @@ export function TagInput({
               {values.map((tag) => (
                 <ComboboxChip
                   key={tag.slug}
-                  className="bg-brand text-white rounded-full"
+                  className="bg-primary text-white rounded-full"
                 >
                   {tag.name}
                 </ComboboxChip>
@@ -117,7 +117,7 @@ export function TagInput({
             type="button"
             onClick={() => void handleCreate()}
             disabled={createTag.isPending}
-            className="w-full flex items-center gap-1.5 px-2 py-1.5 text-left text-sm font-medium text-brand hover:bg-brand/10 rounded-sm transition-colors"
+            className="w-full flex items-center gap-1.5 px-2 py-1.5 text-left text-sm font-medium text-primary hover:bg-primary/10 rounded-sm transition-colors"
           >
             {createTag.isPending
               ? "Creating…"

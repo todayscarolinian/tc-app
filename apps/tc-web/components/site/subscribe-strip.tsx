@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 
 export function SubscribeStrip() {
   return (
-    <div className="border-t border-border bg-surface-cream">
+    <div className="border-t border-border bg-secondary">
       <div className="mx-auto flex max-w-6xl flex-col items-start gap-5 px-4 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
         <div>
           <h3 className="font-display text-lg font-bold text-foreground">

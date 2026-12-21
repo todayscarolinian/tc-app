@@ -138,7 +138,7 @@ export function SearchBar() {
                         <span className="font-display line-clamp-1 font-bold text-foreground group-hover:underline">
                           {article.title}
                         </span>
-                        <span className="font-utility text-xs font-medium text-muted-foreground">
+                        <span className="font-condensed text-xs font-medium text-muted-foreground">
                           By {article.authorName} ·{" "}
                           {formatDisplayDate(
                             article.publishedAt
@@ -158,7 +158,7 @@ export function SearchBar() {
             <Link
               href={`/search?q=${encodeURIComponent(trimmedQuery)}`}
               onClick={close}
-              className="font-utility mt-2 inline-block text-sm font-medium text-brand hover:underline"
+              className="font-condensed mt-2 inline-block text-sm font-medium text-primary hover:underline"
             >
               See all results for &quot;{trimmedQuery}&quot;
             </Link>

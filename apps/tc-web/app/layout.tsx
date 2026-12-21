@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Roboto } from "next/font/google";
+import {
+  Lato,
+  Merriweather,
+  Roboto,
+  Roboto_Condensed,
+  Roboto_Slab,
+} from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { cn } from "@/src/lib/utils";
@@ -11,6 +17,28 @@ const roboto = Roboto({
   subsets: ["latin"],
   style: ["normal", "italic"],
   variable: "--font-roboto",
+});
+
+const robotoCondensed = Roboto_Condensed({
+  subsets: ["latin"],
+  variable: "--font-roboto-condensed",
+});
+
+const robotoSlab = Roboto_Slab({
+  subsets: ["latin"],
+  variable: "--font-roboto-slab",
+});
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  variable: "--font-merriweather",
+});
+
+const lato = Lato({
+  subsets: ["latin"],
+  weight: ["400", "700", "900"],
+  variable: "--font-lato",
 });
 
 export const metadata: Metadata = {
@@ -43,7 +71,16 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={cn("h-full", "antialiased", roboto.variable, "font-sans")}
+      className={cn(
+        "h-full",
+        "antialiased",
+        roboto.variable,
+        robotoCondensed.variable,
+        robotoSlab.variable,
+        merriweather.variable,
+        lato.variable,
+        "font-sans",
+      )}
     >
       <body className="min-h-full flex flex-col">
         {children} <Toaster richColors />

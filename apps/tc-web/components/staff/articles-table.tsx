@@ -111,7 +111,7 @@ export function ArticlesTable({
             <TableCell className="max-w-xs whitespace-normal">
               <Link
                 href={`/staff/articles/${a.slug}`}
-                className="font-display font-bold text-foreground hover:text-brand-strong"
+                className="font-display font-bold text-foreground hover:text-tc-red"
               >
                 {a.title}
               </Link>
@@ -128,7 +128,7 @@ export function ArticlesTable({
             <TableCell className="text-muted-foreground">
               {formatDisplayDate(a.publishedAt)}
             </TableCell>
-            <TableCell className="text-right font-ui font-bold tabular-nums text-foreground">
+            <TableCell className="text-right font-sans font-bold tabular-nums text-foreground">
               {a.views ? a.views.toLocaleString("en-US") : "—"}
             </TableCell>
           </TableRow>

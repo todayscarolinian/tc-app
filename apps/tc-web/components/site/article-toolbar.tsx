@@ -18,7 +18,7 @@ export function ArticleToolbar() {
         aria-pressed={liked}
         onClick={() => setLiked((v) => !v)}
       >
-        <Heart className={liked ? "fill-brand text-brand" : undefined} />
+        <Heart className={liked ? "fill-primary text-primary" : undefined} />
       </Button>
       <Button
         type="button"
@@ -28,7 +28,7 @@ export function ArticleToolbar() {
         aria-pressed={saved}
         onClick={() => setSaved((v) => !v)}
       >
-        <Bookmark className={saved ? "fill-brand text-brand" : undefined} />
+        <Bookmark className={saved ? "fill-primary text-primary" : undefined} />
       </Button>
     </div>
   );

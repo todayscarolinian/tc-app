@@ -40,8 +40,8 @@ export function CoverDropzone({
         if (file) onDrop?.(file);
       }}
       className={cn(
-        "flex w-full flex-col items-center justify-center gap-2 rounded-sm border border-dashed border-border bg-muted/40 text-center transition-colors hover:border-brand hover:bg-brand/5 disabled:cursor-not-allowed disabled:opacity-70",
-        isDragging && "border-brand bg-brand/5",
+        "flex w-full flex-col items-center justify-center gap-2 rounded-sm border border-dashed border-border bg-muted/40 text-center transition-colors hover:border-primary hover:bg-primary/5 disabled:cursor-not-allowed disabled:opacity-70",
+        isDragging && "border-primary bg-primary/5",
         compact ? "px-4 py-6" : "px-6 py-10",
         className,
       )}
@@ -59,7 +59,7 @@ export function CoverDropzone({
           strokeWidth={1.5}
         />
       )}
-      <span className="font-ui text-sm font-bold text-foreground">
+      <span className="font-sans text-sm font-bold text-foreground">
         {isUploading ? "Uploading…" : title}
       </span>
       <span className="text-xs text-muted-foreground">{description}</span>

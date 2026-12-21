@@ -149,7 +149,7 @@ export default async function ArticlePage({
         </Breadcrumb>
 
         {article.caption && (
-          <p className="font-utility mb-6 text-center text-xs text-muted-foreground">
+          <p className="font-condensed mb-6 text-center text-xs text-muted-foreground">
             {article.caption}
           </p>
         )}
@@ -169,7 +169,7 @@ export default async function ArticlePage({
           <div className="mt-4 flex flex-wrap gap-2">
             {articleTags.map((tag) => (
               <Link href={`/topic/${tag.slug}`} key={tag.slug}>
-                <Badge className="bg-brand text-white rounded-full">
+                <Badge className="bg-primary text-white rounded-full">
                   {tag.name}
                 </Badge>
               </Link>
@@ -182,15 +182,15 @@ export default async function ArticlePage({
           className="group mt-6 flex items-center gap-3 border-y border-border py-4"
         >
           <Avatar size="lg">
-            <AvatarFallback className="bg-brand text-white">
+            <AvatarFallback className="bg-primary text-white">
               {article.authorInitials}
             </AvatarFallback>
           </Avatar>
           <div className="grow">
-            <p className="font-ui text-sm font-bold text-foreground group-hover:underline">
+            <p className="font-sans text-sm font-bold text-foreground group-hover:underline">
               By {article.authorName}
             </p>
-            <span className="font-utility text-xs text-muted-foreground">
+            <span className="font-condensed text-xs text-muted-foreground">
               {article.authorRole ? article.authorRole + " · " : ""}
               {formatDisplayDate(article.publishedAt)} ·{" "}
               {formatReadTime(article.readTimeMinutes)}
@@ -200,7 +200,7 @@ export default async function ArticlePage({
 
         {bodyHtml !== null ? (
           <div
-            className="prose mt-8 flex flex-col gap-5 text-[17px] leading-[28px] text-foreground [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:my-1 [&_li]:marker:text-black [&>blockquote]:font-display [&>blockquote]:border-l-4 [&>blockquote]:border-brand [&>blockquote]:py-1 [&>blockquote]:pl-5 [&>blockquote]:text-2xl [&>blockquote]:leading-8 [&>blockquote]:font-semibold [&>blockquote]:italic [&>p:first-of-type]:first-letter:float-left [&>p:first-of-type]:first-letter:pr-3 [&>p:first-of-type]:first-letter:pt-1 [&>p:first-of-type]:first-letter:font-display [&>p:first-of-type]:first-letter:text-6xl [&>p:first-of-type]:first-letter:leading-13 [&>p:first-of-type]:first-letter:font-extrabold [&>p:first-of-type]:first-letter:text-brand-strong"
+            className="prose mt-8 flex flex-col gap-5 text-[17px] leading-[28px] text-foreground [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_li]:my-1 [&_li]:marker:text-black [&>blockquote]:font-display [&>blockquote]:border-l-4 [&>blockquote]:border-primary [&>blockquote]:py-1 [&>blockquote]:pl-5 [&>blockquote]:text-2xl [&>blockquote]:leading-8 [&>blockquote]:font-semibold [&>blockquote]:italic [&>p:first-of-type]:first-letter:float-left [&>p:first-of-type]:first-letter:pr-3 [&>p:first-of-type]:first-letter:pt-1 [&>p:first-of-type]:first-letter:font-display [&>p:first-of-type]:first-letter:text-6xl [&>p:first-of-type]:first-letter:leading-13 [&>p:first-of-type]:first-letter:font-extrabold [&>p:first-of-type]:first-letter:text-tc-red"
             dangerouslySetInnerHTML={{ __html: bodyHtml }}
           />
         ) : (

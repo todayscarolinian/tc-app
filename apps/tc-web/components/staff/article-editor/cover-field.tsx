@@ -45,7 +45,7 @@ export function CoverImageField({
 
   return (
     <div className="flex flex-col gap-1.5">
-      <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+      <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
         Cover image
       </span>
       <input
@@ -100,7 +100,7 @@ export function CoverImageField({
             </Button>
           </div>
           <div className="flex flex-col gap-1 p-2.5 pt-0">
-            <span className="font-utility text-xs font-semibold text-muted-foreground">
+            <span className="font-condensed text-xs font-semibold text-muted-foreground">
               Alt text <span className="text-destructive">*</span>
             </span>
             <Input
@@ -124,7 +124,7 @@ export function CoverImageField({
       ) : (
         <div className="flex flex-col gap-2">
           <div className="flex flex-col gap-1">
-            <span className="font-utility text-xs font-semibold text-muted-foreground">
+            <span className="font-condensed text-xs font-semibold text-muted-foreground">
               Alt text <span className="text-destructive">*</span>
             </span>
             <Input

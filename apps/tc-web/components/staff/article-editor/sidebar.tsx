@@ -59,14 +59,14 @@ export function ArticleEditorSidebar({
   return (
     <aside className="flex flex-col gap-6 border-t border-border bg-card p-5 lg:border-t-0 lg:border-l">
       <div className="flex items-center justify-between">
-        <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+        <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
           Status
         </span>
         <StatusPill status={status} />
       </div>
 
       <div className="flex flex-col gap-1.5">
-        <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+        <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
           Section
         </span>
         <Select
@@ -86,7 +86,7 @@ export function ArticleEditorSidebar({
         </Select>
       </div>
       <div className="flex flex-col gap-1.5">
-        <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+        <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
           Author
         </span>
         <AuthorSelect
@@ -100,7 +100,7 @@ export function ArticleEditorSidebar({
       </div>
 
       <div className="flex flex-col gap-1.5">
-        <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+        <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
           Tags
         </span>
         <TagInput tags={tags} onChange={onTagsChange} />
@@ -110,10 +110,10 @@ export function ArticleEditorSidebar({
 
       <div className="flex items-center justify-between gap-3">
         <div className="flex flex-col gap-0.5">
-          <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+          <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
             Featured
           </span>
-          <p className="font-utility text-[11px] text-muted-foreground">
+          <p className="font-condensed text-[11px] text-muted-foreground">
             Show as the homepage banner. Replaces any other featured story.
           </p>
         </div>
@@ -125,7 +125,7 @@ export function ArticleEditorSidebar({
       </div>
 
       <div className="flex flex-col gap-1.5">
-        <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+        <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
           Publish date
         </span>
         <div className="relative">

@@ -19,12 +19,12 @@ export function StatCard({
 }) {
   return (
     <Card className="relative gap-3 overflow-hidden py-4">
-      <span className="absolute inset-x-0 top-0 h-1 bg-brand" aria-hidden />
+      <span className="absolute inset-x-0 top-0 h-1 bg-primary" aria-hidden />
       <div className="flex items-center justify-between px-(--card-spacing)">
-        <span className="font-utility text-xs font-bold tracking-wide text-muted-foreground uppercase">
+        <span className="font-condensed text-xs font-bold tracking-wide text-muted-foreground uppercase">
           {label}
         </span>
-        <span className="flex size-8 shrink-0 items-center justify-center rounded-sm bg-brand/10 text-brand-strong">
+        <span className="flex size-8 shrink-0 items-center justify-center rounded-sm bg-primary/10 text-tc-red">
           <Icon size={17} />
         </span>
       </div>
@@ -35,7 +35,7 @@ export function StatCard({
         <p className="mt-1.5 text-sm text-muted-foreground">{sub}</p>
         <p
           className={cn(
-            "mt-2 inline-flex items-center gap-1 font-ui text-xs font-bold",
+            "mt-2 inline-flex items-center gap-1 font-sans text-xs font-bold",
             up ? "text-success-strong" : "text-muted-foreground",
           )}
         >

@@ -8,7 +8,7 @@ export function TopStoriesRail({ stories }: { stories: TopStory[] }) {
     <Card size="sm" className="gap-0 py-0">
       <CardHeader className="border-b border-border py-4">
         <CardTitle>Top stories this week</CardTitle>
-        <p className="font-utility text-xs font-semibold tracking-wide text-muted-foreground uppercase">
+        <p className="font-condensed text-xs font-semibold tracking-wide text-muted-foreground uppercase">
           By total views
         </p>
       </CardHeader>
@@ -19,7 +19,7 @@ export function TopStoriesRail({ stories }: { stories: TopStory[] }) {
             href={`/staff/articles/${story.id}`}
             className="flex items-start gap-3 px-4 py-3 hover:bg-muted/50"
           >
-            <span className="font-display w-4 shrink-0 text-lg leading-none font-extrabold text-brand-strong">
+            <span className="font-display w-4 shrink-0 text-lg leading-none font-extrabold text-tc-red">
               {story.rank}
             </span>
             <div className="min-w-0">

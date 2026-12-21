@@ -42,7 +42,7 @@ export function StoryCard({
             {story.dek}
           </p>
         )}
-        <span className="font-utility mt-auto pt-1 text-xs font-medium text-muted-foreground">
+        <span className="font-condensed mt-auto pt-1 text-xs font-medium text-muted-foreground">
           By {story.authorName} · {formatDisplayDate(story.publishedAt)} ·{" "}
           {formatReadTime(story.readTimeMinutes)}
         </span>

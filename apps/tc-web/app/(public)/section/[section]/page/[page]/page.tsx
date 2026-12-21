@@ -81,7 +81,7 @@ export default async function SectionPagePage({
         <h1 className="font-display mt-2 text-4xl font-extrabold text-foreground">
           {section.name}
         </h1>
-        <p className="font-utility mt-2 text-sm font-medium text-muted-foreground">
+        <p className="font-condensed mt-2 text-sm font-medium text-muted-foreground">
           Page {page} of {totalPages}
         </p>
       </div>

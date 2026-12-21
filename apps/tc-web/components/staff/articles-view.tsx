@@ -245,7 +245,7 @@ export function ArticlesView() {
 
         {selected.size > 0 && (
           <div className="flex items-center gap-3 rounded-sm bg-foreground px-4 py-2.5 text-background">
-            <span className="font-ui text-sm font-bold">
+            <span className="font-sans text-sm font-bold">
               {selected.size} selected
             </span>
             <span className="grow" />

@@ -27,7 +27,7 @@ export function MediaCard({
       onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && onToggle()}
       className={cn(
         "cursor-pointer overflow-hidden rounded-sm bg-card ring-1 ring-border transition-shadow hover:shadow-md",
-        selected && "ring-2 ring-brand",
+        selected && "ring-2 ring-primary",
       )}
     >
       <div className="relative">
@@ -43,7 +43,7 @@ export function MediaCard({
             onCheckedChange={onToggle}
             onClick={(e) => e.stopPropagation()}
             aria-label={`Select ${item.name}`}
-            className="border-white/70 data-checked:border-brand"
+            className="border-white/70 data-checked:border-primary"
           />
         </span>
         {incomplete && (
@@ -56,10 +56,10 @@ export function MediaCard({
         )}
       </div>
       <div className="p-3">
-        <p className="truncate font-ui text-xs font-bold text-foreground">
+        <p className="truncate font-sans text-xs font-bold text-foreground">
           {item.name}
         </p>
-        <p className="font-utility mt-0.5 text-[11px] font-semibold text-muted-foreground">
+        <p className="font-condensed mt-0.5 text-[11px] font-semibold text-muted-foreground">
           {formatDimensions(item.width, item.height)} ·{" "}
           {formatBytes(item.sizeBytes)}
         </p>

@@ -106,7 +106,7 @@ export default async function SectionPage({
               <p className="mt-2 text-base leading-6 text-text-secondary">
                 {lead.dek}
               </p>
-              <span className="font-utility mt-3 block text-xs font-medium text-muted-foreground">
+              <span className="font-condensed mt-3 block text-xs font-medium text-muted-foreground">
                 By {lead.authorName} · {formatDisplayDate(lead.publishedAt)} ·{" "}
                 {formatReadTime(lead.readTimeMinutes)}
               </span>

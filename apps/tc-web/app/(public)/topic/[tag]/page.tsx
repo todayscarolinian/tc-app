@@ -56,7 +56,7 @@ export default async function TopicPage({ params }: Props) {
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
       <div className="border-b border-border pb-8">
-        <span className="tc-kicker text-brand">Topic</span>
+        <span className="tc-kicker text-primary">Topic</span>
         <h1 className="font-display mt-2 text-4xl font-extrabold text-foreground">
           {tag.name}
         </h1>
