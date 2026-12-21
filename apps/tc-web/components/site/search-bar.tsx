@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Form from "next/form";
 import { Search, SearchX, Loader2 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 import { Input } from "@/components/ui/input";
 import {
   Sheet,

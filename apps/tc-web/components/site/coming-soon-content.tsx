@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Clock } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 
 export function ComingSoonContent() {
   return (

@@ -1,5 +1,5 @@
 import { AlertTriangle } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 
 export function ErrorState({
   title = "Something went wrong",

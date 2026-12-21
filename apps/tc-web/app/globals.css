@@ -1,6 +1,5 @@
 /* Shared TC theme: Tailwind, tokens, fonts and shadcn colours */
 @import "@todayscarolinian/ui/globals.css";
-@import "shadcn/tailwind.css";
 
 /* Enables Tailwind's "prose" / "prose-*" utilities used to style
    server-rendered article body HTML (see article-format.ts) so it matches

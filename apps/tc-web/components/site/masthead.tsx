@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 import { ThemeToggle } from "@/components/site/theme-toggle";
 import { SearchBar } from "@/components/site/search-bar";
 import { ENABLE_SUBSCRIPTION } from "@/src/lib/flags";

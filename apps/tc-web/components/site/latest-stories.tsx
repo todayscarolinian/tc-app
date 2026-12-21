@@ -5,7 +5,7 @@ import { ChevronDown, Newspaper } from "lucide-react";
 import type { Article } from "@/src/entities/article/core/article.domain";
 import { StoryCard } from "@/components/site/story-card";
 import { EmptyState } from "@/components/site/empty-state";
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 
 const PAGE_SIZE = 6;
 

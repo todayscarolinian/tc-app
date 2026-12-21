@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 
 import { Images, Trash2, Upload } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 import { Input } from "@/components/ui/input";
 
 import { PhotoPlaceholder } from "@/components/site/photo-placeholder";

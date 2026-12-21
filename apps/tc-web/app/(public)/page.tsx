@@ -8,7 +8,7 @@ import { LatestStories } from "@/components/site/latest-stories";
 import { StoryCard } from "@/components/site/story-card";
 import { SubscribeStrip } from "@/components/site/subscribe-strip";
 import { EmptyState } from "@/components/site/empty-state";
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 import { ENABLE_SUBSCRIPTION, ENABLE_ANALYTICS } from "@/src/lib/flags";
 
 export const revalidate = 60;

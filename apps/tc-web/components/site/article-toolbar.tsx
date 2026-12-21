@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Heart, Bookmark } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 
 export function ArticleToolbar() {
   const [liked, setLiked] = useState(false);

@@ -4,7 +4,7 @@ import Link from "next/link";
 
 import { Archive, ArrowLeft, ArrowRight, FileText, Undo2 } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
+import { Button } from "@todayscarolinian/ui/components/button";
 import { cn } from "@/src/lib/utils";
 
 import type { ArticleStatus } from "@/src/entities/article/core/article.types";
