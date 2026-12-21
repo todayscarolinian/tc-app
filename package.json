@@ -10,10 +10,9 @@
     "prepare": "npx lefthook install"
   },
   "devDependencies": {
-    "@todayscarolinian/eslint-config": "*",
-    "eslint": "10.9.1",
-    "globals": "17.12.0",
     "lefthook": "^2.1.14",
+    "oxlint": "1.86.0",
+    "oxlint-tsgolint": "7.0.2003",
     "prettier": "3.9.6",
     "turbo": "^2.11.3",
     "typescript": "7.0.2"
@@ -21,12 +20,7 @@
   "engines": {
     "node": ">=24"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "npm",
-      "version": "11.13.0"
-    }
-  },
+  "packageManager": "npm@11.19.1",
   "workspaces": [
     "apps/*",
     "packages/*"

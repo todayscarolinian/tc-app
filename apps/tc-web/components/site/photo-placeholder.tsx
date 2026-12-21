@@ -18,7 +18,7 @@ export function PhotoPlaceholder({
 }) {
   if (src) {
     return (
-      // eslint-disable-next-line @next/next/no-img-element -- external Firebase Storage URL, no remotePatterns configured yet
+      // oxlint-disable-next-line nextjs/no-img-element -- external Firebase Storage URL, no remotePatterns configured yet
       <img
         src={src}
         alt={alt ?? ""}

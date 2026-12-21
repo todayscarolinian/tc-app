@@ -147,7 +147,9 @@ describe("unpublishArticle", () => {
     "throws when unpublishing a %s article",
     (from) => {
       const article = makeArticle({ status: from });
-      expect(() => unpublishArticle(article)).toThrow();
+      expect(() => unpublishArticle(article)).toThrow(
+        `Cannot unpublish an article with status ${from}`,
+      );
     },
   );
 });
@@ -164,7 +166,9 @@ describe("archiveArticle", () => {
 
   it("throws when archiving an already-Archived article", () => {
     const article = makeArticle({ status: "Archived" });
-    expect(() => archiveArticle(article)).toThrow();
+    expect(() => archiveArticle(article)).toThrow(
+      "Article is already archived",
+    );
   });
 
   it("clears featured so a taken-down article can't stay the banner pick", () => {

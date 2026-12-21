@@ -13,7 +13,7 @@ commit-msg:
 pre-commit:
   parallel: true
   jobs:
-    - run: npx eslint --fix {staged_files}
+    - run: npx oxlint --fix --deny-warnings {staged_files}
       name: Lint staged files
       glob:
         - '*.js'

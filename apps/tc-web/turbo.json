@@ -16,7 +16,8 @@
         "NEXT_PUBLIC_GA_MEASUREMENT_ID",
         "NEXT_PUBLIC_HERALD_AUTH_URL",
         "NEXT_PUBLIC_HERALD_CORE_URL",
-        "NEXT_PUBLIC_SITE_URL"
+        "NEXT_PUBLIC_SITE_URL",
+        "NODE_ENV"
       ]
     }
   }

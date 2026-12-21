@@ -43,7 +43,7 @@ export function SearchBar() {
     if (!debouncedQuery) return;
 
     const id = ++requestId.current;
-    (async () => {
+    void (async () => {
       try {
         const res = await fetch(
           `/api/search?q=${encodeURIComponent(debouncedQuery)}`,

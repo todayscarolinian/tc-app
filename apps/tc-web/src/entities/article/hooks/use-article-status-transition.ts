@@ -20,7 +20,9 @@ export function useArticleStatusTransition() {
       }).then(parseArticleResponse),
     onSuccess: (article) => {
       queryClient.setQueryData(articleKeys.staffDetail(article.slug), article);
-      queryClient.invalidateQueries({ queryKey: articleKeys.staffLists() });
+      void queryClient.invalidateQueries({
+        queryKey: articleKeys.staffLists(),
+      });
     },
   });
 }

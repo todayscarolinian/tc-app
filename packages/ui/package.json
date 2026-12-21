@@ -10,18 +10,17 @@
     "./components/*": "./src/components/*.tsx"
   },
   "scripts": {
-    "lint": "eslint . --max-warnings 0",
+    "lint": "oxlint --type-aware --deny-warnings",
     "generate:component": "turbo gen react-component",
     "check-types": "tsc --noEmit"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
-    "@todayscarolinian/eslint-config": "*",
+    "@todayscarolinian/oxlint-config": "*",
     "@todayscarolinian/typescript-config": "*",
     "@types/node": "26.4.1",
     "@types/react": "19.2.18",
     "@types/react-dom": "19.2.5",
-    "eslint": "10.9.1",
     "tailwindcss": "^4.3.3",
     "typescript": "7.0.2"
   },

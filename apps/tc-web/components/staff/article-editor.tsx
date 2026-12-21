@@ -335,10 +335,10 @@ export function ArticleEditor({
         hasPendingSchedule={hasPendingSchedule}
         isBusy={isBusy}
         isSaving={isSaving}
-        onArchive={archiveDraft}
-        onSaveDraft={saveDraft}
-        onPublish={publishDraft}
-        onUnpublish={unpublishDraft}
+        onArchive={() => void archiveDraft()}
+        onSaveDraft={() => void saveDraft()}
+        onPublish={() => void publishDraft()}
+        onUnpublish={() => void unpublishDraft()}
       />
 
       <div className="grid flex-1 grid-cols-1 lg:grid-cols-[1fr_320px]">
@@ -412,8 +412,8 @@ export function ArticleEditor({
             previewBlobUrl: coverImage.previewBlobUrl,
             pendingCoverFile: coverImage.pendingCoverFile,
             isUploadingCover: coverImage.isUploadingCover,
-            onFileSelected: coverImage.handleCoverFile,
-            onRetryUpload: coverImage.uploadCoverFile,
+            onFileSelected: (file) => void coverImage.handleCoverFile(file),
+            onRetryUpload: (file) => void coverImage.uploadCoverFile(file),
             onRemove: coverImage.removeCoverImage,
             onAttachLibraryAsset: coverImage.attachLibraryAsset,
           }}

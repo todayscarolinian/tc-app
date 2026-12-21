@@ -242,7 +242,7 @@ shape — follow the checklist above to fill them in.
    as a prerequisite in `entities/media/README.md` and
    `entities/analytics/README.md`.
 5. Nothing enforces the dependency rule automatically (e.g. a `core/*.ts`
-   file accidentally importing `next/navigation`). `eslint-plugin-boundaries`
+   file accidentally importing `next/navigation`). An import-boundary lint rule
    is a reasonable low-cost follow-up, not included in this pass.
 6. The auth stub (`InMemorySessionAdapter`) still exists as an
    always-logged-in fallback, and there is no unauthenticated path for

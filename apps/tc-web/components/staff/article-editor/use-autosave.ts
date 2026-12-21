@@ -29,7 +29,7 @@ export function useAutosave(params: {
     }
     isDirtyRef.current = true;
     blockedRef.current = false;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps
   }, params.dirtyWatch);
 
   const markDirty = () => {

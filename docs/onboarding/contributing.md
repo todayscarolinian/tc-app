@@ -411,13 +411,13 @@ We use [lefthook](https://github.com/evilmartians/lefthook) to run checks on you
 
 | When                   | What runs                                                                                                          | If it fails                                    |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------- |
-| `git commit` (before)  | **ESLint** and **Prettier** automatically fix and format your staged `.js`, `.jsx`, `.ts`, `.tsx`, and `.md` files | Commit is cancelled; fix the lint errors shown |
+| `git commit` (before)  | **Oxlint** and **Prettier** automatically fix and format your staged `.js`, `.jsx`, `.ts`, `.tsx`, and `.md` files | Commit is cancelled; fix the lint errors shown |
 | `git commit` (message) | Your commit message is checked against the [Commit Message Rules](#commit-message-rules)                           | Commit is cancelled; rewrite your message      |
 | `git push` (before)    | Your branch name is checked against the [Branch Naming Rules](#branch-naming-rules)                                | Push is cancelled; rename your branch          |
 
 A few things worth knowing:
 
-- **Fixed files are re-staged for you.** If ESLint or Prettier reformat a file, the fixed version is automatically included in your commit.
+- **Fixed files are re-staged for you.** If Oxlint or Prettier fix a file, the fixed version is automatically included in your commit.
 - **You can name branches anything locally.** The branch-name check only runs when you push, so you can experiment freely — just rename before pushing.
 - **Merge, revert, and squash commits skip the message check.** Git generates their messages for you (e.g. `Merge branch 'develop'...`), so they don't need to follow the format.
 
@@ -453,7 +453,7 @@ Once your branch is pushed:
 - **You're assigned automatically** as the PR's assignee.
 - **Reviewers are requested automatically** based on [`.github/CODEOWNERS`](../../.github/CODEOWNERS).
 - **CI checks run automatically.** GitHub runs these on every PR (only for the packages your PR affects):
-  - **Lint Check** — ESLint
+  - **Lint Check** — Oxlint, including type-aware rules
   - **Build and TypeScript Check** — builds the project and checks types
   - **Unit Tests** — runs the test suite
 

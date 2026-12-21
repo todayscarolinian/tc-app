@@ -114,7 +114,7 @@ export function CoverImageField({
                 size="sm"
                 className="mt-1"
                 disabled={isUploadingCover || !coverImageAlt.trim()}
-                onClick={() => void onRetryUpload(pendingCoverFile)}
+                onClick={() => onRetryUpload(pendingCoverFile)}
               >
                 {isUploadingCover ? "Uploading…" : "Attach cover"}
               </Button>

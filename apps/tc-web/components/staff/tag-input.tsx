@@ -115,7 +115,7 @@ export function TagInput({
         {showCreateOption && (
           <button
             type="button"
-            onClick={handleCreate}
+            onClick={() => void handleCreate()}
             disabled={createTag.isPending}
             className="w-full flex items-center gap-1.5 px-2 py-1.5 text-left text-sm font-medium text-brand hover:bg-brand/10 rounded-sm transition-colors"
           >

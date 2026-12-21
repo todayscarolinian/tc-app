@@ -1,7 +1,7 @@
 import { JSONContent } from "@tiptap/core";
 import { ArticleStatus } from "@/src/entities/article/core/article.types";
 
-type Article = {
+export type Article = {
   slug: string;
   sectionSlug: string;
   title: string;
@@ -29,7 +29,7 @@ type Article = {
   updatedAt: Date;
 };
 
-type Author = {
+export type Author = {
   authorId: string;
   name: string;
   slug: string;
@@ -40,7 +40,7 @@ type Author = {
   updatedAt: Date;
 };
 
-type Media = {
+export type Media = {
   name: string;
   folder: string;
   tagSlugs: string[]; // Tag.slug values, same convention as Article.tagSlugs
@@ -57,7 +57,7 @@ type Media = {
   iconKey: string;
 };
 
-type Tag = {
+export type Tag = {
   name: string;
   slug: string;
   description: string;

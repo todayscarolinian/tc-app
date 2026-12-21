@@ -34,7 +34,7 @@ import {
 type Config = {
   key: string;
   label: string | null;
-  icon: typeof Bold | typeof List | null;
+  icon: typeof Bold | null;
   title: string;
   action: (editor: Editor) => void;
   isActiveKey?: keyof EditorToolbarState;

@@ -236,7 +236,6 @@ describe("articleService sweepDuePublishes (S3-02 lazy write-on-read)", () => {
     );
 
     const flakyRepo: ArticleRepository = {
-      ...inMemory,
       listPublished: inMemory.listPublished.bind(inMemory),
       findBySlug: inMemory.findBySlug.bind(inMemory),
       findPublishedBySlug: inMemory.findPublishedBySlug.bind(inMemory),
