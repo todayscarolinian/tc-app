@@ -5,7 +5,7 @@ import Link from "next/link";
 import Form from "next/form";
 import { Search, SearchX, Loader2 } from "lucide-react";
 import { Button } from "@todayscarolinian/ui/components/button";
-import { Input } from "@/components/ui/input";
+import { Input } from "@todayscarolinian/ui/components/input";
 import {
   Sheet,
   SheetTrigger,
@@ -13,7 +13,7 @@ import {
   SheetHeader,
   SheetTitle,
   SheetDescription,
-} from "@/components/ui/sheet";
+} from "@todayscarolinian/ui/components/sheet";
 import { EmptyState } from "@/components/site/empty-state";
 import { getSectionName } from "@/src/entities/section/infrastructure/static-section.repository";
 import { kickerClassForSection, sectionIcon } from "@/src/lib/section-style";

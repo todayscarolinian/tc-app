@@ -9,14 +9,14 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@/components/ui/table";
-import { Checkbox } from "@/components/ui/checkbox";
+} from "@todayscarolinian/ui/components/table";
+import { Checkbox } from "@todayscarolinian/ui/components/checkbox";
 import { SectionDot } from "@/components/staff/section-dot";
 import { StatusPill } from "@/components/staff/status-pill";
 import type { Article } from "@/src/entities/article/core/article.domain";
 import { getSectionName } from "@/src/entities/section/infrastructure/static-section.repository";
 import { formatDisplayDate } from "@/src/lib/article-format";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 export type ArticleSortKey =
   "title" | "section" | "author" | "status" | "date" | "views";

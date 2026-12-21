@@ -7,7 +7,7 @@ import {
   ComboboxInput,
   ComboboxItem,
   ComboboxList,
-} from "@/components/ui/combobox";
+} from "@todayscarolinian/ui/components/combobox";
 import { UserProfile } from "@/src/lib/herald/types";
 
 type AuthorSelectProps = {

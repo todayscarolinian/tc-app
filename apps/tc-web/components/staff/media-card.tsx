@@ -1,12 +1,12 @@
 "use client";
 
-import { Checkbox } from "@/components/ui/checkbox";
-import { Badge } from "@/components/ui/badge";
+import { Checkbox } from "@todayscarolinian/ui/components/checkbox";
+import { Badge } from "@todayscarolinian/ui/components/badge";
 import { PhotoPlaceholder } from "@/components/site/photo-placeholder";
 import type { MediaAssetDTO } from "@/src/entities/media/core/media.domain";
 import { canAttachMedia } from "@/src/entities/media/core/media.domain";
 import { formatBytes, formatDimensions } from "@/src/lib/media-format";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 export function MediaCard({
   item,

@@ -1,8 +1,8 @@
 "use client";
 
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { SidebarTrigger } from "@/components/ui/sidebar";
-import { Skeleton } from "@/components/ui/skeleton";
+import { Avatar, AvatarFallback } from "@todayscarolinian/ui/components/avatar";
+import { SidebarTrigger } from "@todayscarolinian/ui/components/sidebar";
+import { Skeleton } from "@todayscarolinian/ui/components/skeleton";
 import { useCurrentStaffUser } from "@/src/lib/herald/use-current-staff-user";
 
 export function PageHeader({

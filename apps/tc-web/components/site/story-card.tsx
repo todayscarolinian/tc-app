@@ -4,7 +4,7 @@ import { getSectionName } from "@/src/entities/section/infrastructure/static-sec
 import { kickerClassForSection, sectionIcon } from "@/src/lib/section-style";
 import { formatDisplayDate, formatReadTime } from "@/src/lib/article-format";
 import { PhotoPlaceholder } from "@/components/site/photo-placeholder";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 export function StoryCard({
   story,

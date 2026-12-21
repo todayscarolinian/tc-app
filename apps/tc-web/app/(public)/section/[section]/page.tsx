@@ -9,7 +9,7 @@ import { PhotoPlaceholder } from "@/components/site/photo-placeholder";
 import { StoryCard } from "@/components/site/story-card";
 import { Pager } from "@/components/site/pager";
 import { EmptyState } from "@/components/site/empty-state";
-import { Badge } from "@/components/ui/badge";
+import { Badge } from "@todayscarolinian/ui/components/badge";
 
 export async function generateStaticParams() {
   const sections = await articleService.listSections();

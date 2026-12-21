@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Archive, ArrowLeft, ArrowRight, FileText, Undo2 } from "lucide-react";
 
 import { Button } from "@todayscarolinian/ui/components/button";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 import type { ArticleStatus } from "@/src/entities/article/core/article.types";
 import type { AutosaveStatus } from "./use-autosave";

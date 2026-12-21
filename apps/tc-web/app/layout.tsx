@@ -8,10 +8,10 @@ import {
 } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 import { SITE_URL, SITE_NAME } from "@/src/lib/site";
 import { PUBLICATION } from "@/src/entities/publication/infrastructure/publication.composition";
-import { Toaster } from "@/components/ui/sonner";
+import { Toaster } from "@todayscarolinian/ui/components/sonner";
 
 const roboto = Roboto({
   subsets: ["latin"],

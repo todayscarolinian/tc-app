@@ -13,7 +13,7 @@ import {
   ComboboxList,
   ComboboxValue,
   useComboboxAnchor,
-} from "@/components/ui/combobox";
+} from "@todayscarolinian/ui/components/combobox";
 import type { Tag } from "@/src/entities/tag/core/tag.domain";
 import { useTags } from "@/src/entities/tag/hooks/use-tags";
 import { useCreateTagMutation } from "@/src/entities/tag/hooks/use-create-tag";

@@ -6,7 +6,7 @@ import {
   ChartTooltip,
   ChartTooltipContent,
   type ChartConfig,
-} from "@/components/ui/chart";
+} from "@todayscarolinian/ui/components/chart";
 import type { PageviewPoint } from "@/src/lib/staff-data";
 
 const chartConfig = {

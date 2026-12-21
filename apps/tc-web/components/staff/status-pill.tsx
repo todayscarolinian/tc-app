@@ -1,5 +1,5 @@
 import type { ArticleStatus } from "@/src/entities/article/core/article.types";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 const PILL_CLASS: Record<ArticleStatus, string> = {
   Published: "bg-success/15 text-success-strong",

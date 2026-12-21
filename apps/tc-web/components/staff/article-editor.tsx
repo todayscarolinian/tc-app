@@ -20,7 +20,7 @@ import {
   getSectionName,
 } from "@/src/entities/section/infrastructure/static-section.repository";
 import type { SectionName } from "@/src/entities/section/core/section.types";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 import { EditorToolbar } from "./editor-toolbar";
 import { ArticleEditorHeader } from "./article-editor/header";

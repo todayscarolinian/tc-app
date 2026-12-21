@@ -2,15 +2,15 @@
 
 import { Calendar } from "lucide-react";
 
-import { Input } from "@/components/ui/input";
-import { Switch } from "@/components/ui/switch";
+import { Input } from "@todayscarolinian/ui/components/input";
+import { Switch } from "@todayscarolinian/ui/components/switch";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select";
+} from "@todayscarolinian/ui/components/select";
 
 import { StatusPill } from "@/components/staff/status-pill";
 import { TagInput } from "@/components/staff/tag-input";

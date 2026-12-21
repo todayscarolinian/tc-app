@@ -1,6 +1,6 @@
 import { TrendingUp, type LucideIcon } from "lucide-react";
-import { Card } from "@/components/ui/card";
-import { cn } from "@/src/lib/utils";
+import { Card } from "@todayscarolinian/ui/components/card";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 export function StatCard({
   label,

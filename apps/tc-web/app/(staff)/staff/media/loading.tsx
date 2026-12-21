@@ -1,4 +1,4 @@
-import { Skeleton } from "@/components/ui/skeleton";
+import { Skeleton } from "@todayscarolinian/ui/components/skeleton";
 
 export default function StaffMediaLoading() {
   return (

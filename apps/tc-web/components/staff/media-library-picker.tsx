@@ -9,14 +9,14 @@ import {
   SheetDescription,
   SheetHeader,
   SheetTitle,
-} from "@/components/ui/sheet";
+} from "@todayscarolinian/ui/components/sheet";
 import { PhotoPlaceholder } from "@/components/site/photo-placeholder";
-import { Badge } from "@/components/ui/badge";
+import { Badge } from "@todayscarolinian/ui/components/badge";
 import { EmptyState } from "@/components/site/empty-state";
 import type { MediaAssetDTO } from "@/src/entities/media/core/media.domain";
 import { canAttachMedia } from "@/src/entities/media/core/media.domain";
 import { useMediaAssets } from "@/src/entities/media/hooks/use-media-assets";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 export function MediaLibraryPicker({
   open,

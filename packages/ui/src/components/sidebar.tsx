@@ -5,24 +5,24 @@ import { mergeProps } from "@base-ui/react/merge-props";
 import { useRender } from "@base-ui/react/use-render";
 import { cva, type VariantProps } from "class-variance-authority";
 
-import { useIsMobile } from "@/hooks/use-mobile";
-import { cn } from "@/src/lib/utils";
+import { useIsMobile } from "@todayscarolinian/ui/hooks/use-mobile";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 import { Button } from "@todayscarolinian/ui/components/button";
-import { Input } from "@/components/ui/input";
-import { Separator } from "@/components/ui/separator";
+import { Input } from "@todayscarolinian/ui/components/input";
+import { Separator } from "@todayscarolinian/ui/components/separator";
 import {
   Sheet,
   SheetContent,
   SheetDescription,
   SheetHeader,
   SheetTitle,
-} from "@/components/ui/sheet";
-import { Skeleton } from "@/components/ui/skeleton";
+} from "@todayscarolinian/ui/components/sheet";
+import { Skeleton } from "@todayscarolinian/ui/components/skeleton";
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from "@/components/ui/tooltip";
+} from "@todayscarolinian/ui/components/tooltip";
 import { PanelLeftIcon } from "lucide-react";
 
 const SIDEBAR_COOKIE_NAME = "sidebar_state";

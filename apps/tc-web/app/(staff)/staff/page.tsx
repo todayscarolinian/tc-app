@@ -6,7 +6,7 @@ import {
   HydrationBoundary,
 } from "@tanstack/react-query";
 import { Button } from "@todayscarolinian/ui/components/button";
-import { Badge } from "@/components/ui/badge";
+import { Badge } from "@todayscarolinian/ui/components/badge";
 import { PageHeader } from "@/components/staff/page-header";
 import { StatCard } from "@/components/staff/stat-card";
 import { ChartPanel } from "@/components/staff/chart-panel";

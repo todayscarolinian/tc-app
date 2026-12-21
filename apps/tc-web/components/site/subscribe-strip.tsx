@@ -1,7 +1,7 @@
 "use client";
 
 import { Mail, ArrowRight } from "lucide-react";
-import { Input } from "@/components/ui/input";
+import { Input } from "@todayscarolinian/ui/components/input";
 import { Button } from "@todayscarolinian/ui/components/button";
 
 export function SubscribeStrip() {

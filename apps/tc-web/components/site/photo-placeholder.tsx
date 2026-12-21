@@ -1,5 +1,5 @@
 import { Newspaper, type LucideIcon } from "lucide-react";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 export function PhotoPlaceholder({
   icon: Icon = Newspaper,

@@ -1,6 +1,6 @@
 import { LineChart } from "lucide-react";
 import { EmptyState } from "@/components/site/empty-state";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 export function AnalyticsComingSoon({ className }: { className?: string }) {
   return (

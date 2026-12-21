@@ -12,7 +12,7 @@ import {
   type SectionInfo,
 } from "@/src/entities/section/infrastructure/static-section.repository";
 import type { SectionName } from "@/src/entities/section/core/section.types";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 const ACCENT_TEXT_CLASS: Record<SectionInfo["accent"], string> = {
   news: "text-section-news",

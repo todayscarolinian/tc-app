@@ -12,14 +12,14 @@ import {
   Trash2,
 } from "lucide-react";
 import { Button } from "@todayscarolinian/ui/components/button";
-import { Input } from "@/components/ui/input";
+import { Input } from "@todayscarolinian/ui/components/input";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select";
+} from "@todayscarolinian/ui/components/select";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -30,7 +30,7 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
   AlertDialogTrigger,
-} from "@/components/ui/alert-dialog";
+} from "@todayscarolinian/ui/components/alert-dialog";
 import {
   ArticlesTable,
   type ArticleSort,

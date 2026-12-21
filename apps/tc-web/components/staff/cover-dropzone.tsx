@@ -1,7 +1,7 @@
 "use client";
 
 import { Loader2, UploadCloud } from "lucide-react";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 import { useState } from "react";
 
 export function CoverDropzone({

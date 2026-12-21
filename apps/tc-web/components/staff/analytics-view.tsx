@@ -3,7 +3,11 @@
 // Rendered only behind ENABLE_ANALYTICS (src/lib/flags.ts) — dormant by default.
 import { useMemo, useState } from "react";
 import { Eye, Flame, TrendingUp } from "lucide-react";
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import {
+  Tabs,
+  TabsList,
+  TabsTrigger,
+} from "@todayscarolinian/ui/components/tabs";
 import { PageHeader } from "@/components/staff/page-header";
 import { StatCard } from "@/components/staff/stat-card";
 import { ChartPanel } from "@/components/staff/chart-panel";

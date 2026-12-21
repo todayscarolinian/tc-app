@@ -4,15 +4,15 @@ import { useMemo, useRef, useState } from "react";
 import { Download, Images, Trash2, Upload as UploadIcon } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@todayscarolinian/ui/components/button";
-import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
+import { Input } from "@todayscarolinian/ui/components/input";
+import { Label } from "@todayscarolinian/ui/components/label";
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select";
+} from "@todayscarolinian/ui/components/select";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -22,7 +22,7 @@ import {
   AlertDialogFooter,
   AlertDialogHeader,
   AlertDialogTitle,
-} from "@/components/ui/alert-dialog";
+} from "@todayscarolinian/ui/components/alert-dialog";
 import { PageHeader } from "@/components/staff/page-header";
 import { MediaGrid } from "@/components/staff/media-grid";
 import { CoverDropzone } from "@/components/staff/cover-dropzone";
@@ -38,7 +38,7 @@ import { useMediaAssets } from "@/src/entities/media/hooks/use-media-assets";
 import { useUploadMediaMutation } from "@/src/entities/media/hooks/use-upload-media";
 import { useBulkDeleteMediaMutation } from "@/src/entities/media/hooks/use-delete-media";
 import { useTags } from "@/src/entities/tag/hooks/use-tags";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 const UPLOAD_FOLDERS = MEDIA_FOLDERS.filter((folder) => folder !== "All");
 

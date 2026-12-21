@@ -6,8 +6,8 @@ import { sectionIcon } from "@/src/lib/section-style";
 import { formatDisplayDate, formatReadTime } from "@/src/lib/article-format";
 import { PhotoPlaceholder } from "@/components/site/photo-placeholder";
 import { StoryCard } from "@/components/site/story-card";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
+import { Avatar, AvatarFallback } from "@todayscarolinian/ui/components/avatar";
+import { Badge } from "@todayscarolinian/ui/components/badge";
 
 export async function generateStaticParams() {
   const articles = await articleService.listPublished();

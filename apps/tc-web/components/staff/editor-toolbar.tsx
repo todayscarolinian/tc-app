@@ -17,7 +17,7 @@ import {
   Undo2,
   Redo2,
 } from "lucide-react";
-import { cn } from "@/src/lib/utils";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 import {
   ALLOWED_IMAGE_CONTENT_TYPES,

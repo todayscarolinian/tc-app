@@ -15,8 +15,8 @@ import { PhotoPlaceholder } from "@/components/site/photo-placeholder";
 import { StoryCard } from "@/components/site/story-card";
 import { SubscribeStrip } from "@/components/site/subscribe-strip";
 import { ShareRow } from "@/components/site/share-row";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
+import { Avatar, AvatarFallback } from "@todayscarolinian/ui/components/avatar";
+import { Badge } from "@todayscarolinian/ui/components/badge";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -24,7 +24,7 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "@/components/ui/breadcrumb";
+} from "@todayscarolinian/ui/components/breadcrumb";
 import { ENABLE_SUBSCRIPTION } from "@/src/lib/flags";
 
 export async function generateStaticParams() {

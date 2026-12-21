@@ -12,16 +12,16 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
-} from "@/components/ui/sidebar";
+} from "@todayscarolinian/ui/components/sidebar";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Skeleton } from "@/components/ui/skeleton";
+} from "@todayscarolinian/ui/components/dropdown-menu";
+import { Avatar, AvatarFallback } from "@todayscarolinian/ui/components/avatar";
+import { Skeleton } from "@todayscarolinian/ui/components/skeleton";
 import { STAFF_NAV_ITEMS } from "@/src/lib/staff-data";
 import { useCurrentStaffUser } from "@/src/lib/herald/use-current-staff-user";
 

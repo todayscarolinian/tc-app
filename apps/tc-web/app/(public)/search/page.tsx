@@ -4,7 +4,7 @@ import { Search, SearchX } from "lucide-react";
 import { articleService } from "@/src/entities/article/services/article.service.factory";
 import { StoryCard } from "@/components/site/story-card";
 import { EmptyState } from "@/components/site/empty-state";
-import { Input } from "@/components/ui/input";
+import { Input } from "@todayscarolinian/ui/components/input";
 
 type Props = {
   searchParams: Promise<{ q?: string | string[] }>;

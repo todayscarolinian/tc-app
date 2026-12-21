@@ -2,8 +2,17 @@
 
 import { useState } from "react";
 import { FileText } from "lucide-react";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@todayscarolinian/ui/components/card";
+import {
+  Tabs,
+  TabsList,
+  TabsTrigger,
+} from "@todayscarolinian/ui/components/tabs";
 import { ArticlesTable } from "@/components/staff/articles-table";
 import { EmptyState } from "@/components/site/empty-state";
 import type { ArticleStatus } from "@/src/entities/article/core/article.types";

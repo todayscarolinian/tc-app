@@ -3,8 +3,8 @@
 import { useState } from "react";
 import { Link2, Check } from "lucide-react";
 // import { FacebookIcon, XIcon } from "@/components/site/social-icons";
-// import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { cn } from "@/src/lib/utils";
+// import { Tooltip, TooltipContent, TooltipTrigger } from "@todayscarolinian/ui/components/tooltip";
+import { cn } from "@todayscarolinian/ui/lib/utils";
 
 interface ShareRowProps {
   url: string;

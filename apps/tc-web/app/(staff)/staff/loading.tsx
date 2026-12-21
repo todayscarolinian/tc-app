@@ -1,5 +1,5 @@
-import { Skeleton } from "@/components/ui/skeleton";
-import { Card } from "@/components/ui/card";
+import { Skeleton } from "@todayscarolinian/ui/components/skeleton";
+import { Card } from "@todayscarolinian/ui/components/card";
 
 export default function StaffDashboardLoading() {
   return (
