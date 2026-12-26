@@ -16,20 +16,26 @@ This Turborepo includes the following packages/apps:
 
 ### Apps and Packages
 
-- `docs`: a [Next.js](https://nextjs.org/) app
-- `web`: another [Next.js](https://nextjs.org/) app
-- `@repo/ui`: a stub React component library shared by both `web` and `docs` applications
-- `@repo/eslint-config`: `eslint` configurations (includes `@next/eslint-plugin-next` and `eslint-config-prettier`)
-- `@repo/typescript-config`: `tsconfig.json`s used throughout the monorepo
+- `tc-web`: the Today's Carolinian public site and staff CMS, a [Next.js](https://nextjs.org/) app on port 3003 (`apps/tc-web`)
+- `@todayscarolinian/ui`: the shared TC theme, fonts and shadcn (Base UI) components
+- `@todayscarolinian/oxlint-config`: shared [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) presets (`base`, `next`, `react-internal`)
+- `@todayscarolinian/typescript-config`: `tsconfig.json`s used throughout the monorepo
 
 Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
+
+To set up a local environment, see [Getting started](docs/onboarding/getting-started.md).
+
+### Decision records
+
+- Repo-wide ADRs live in [`docs/adr/`](docs/adr/).
+- tc-web's ADRs live in [`apps/tc-web/docs/adr/`](apps/tc-web/docs/adr/) and are numbered separately.
 
 ### Utilities
 
 This Turborepo has some additional tools already setup for you:
 
 - [TypeScript](https://www.typescriptlang.org/) for static type checking
-- [ESLint](https://eslint.org/) for code linting
+- [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) for code linting, with type-aware rules through `oxlint-tsgolint`
 - [Prettier](https://prettier.io) for code formatting
 
 ### Build
@@ -57,15 +63,15 @@ You can build a specific package by using a [filter](https://turborepo.dev/docs/
 With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed:
 
 ```sh
-turbo build --filter=docs
+turbo build --filter=tc-web
 ```
 
 Without global `turbo`:
 
 ```sh
-npx turbo build --filter=docs
-npm exec turbo build --filter=docs
-npm exec turbo build --filter=docs
+npx turbo build --filter=tc-web
+npm exec turbo build --filter=tc-web
+npm exec turbo build --filter=tc-web
 ```
 
 ### Develop
@@ -93,15 +99,15 @@ You can develop a specific package by using a [filter](https://turborepo.dev/doc
 With [global `turbo`](https://turborepo.dev/docs/getting-started/installation#global-installation) installed:
 
 ```sh
-turbo dev --filter=web
+turbo dev --filter=tc-web
 ```
 
 Without global `turbo`:
 
 ```sh
-npx turbo dev --filter=web
-npm exec turbo dev --filter=web
-npm exec turbo dev --filter=web
+npx turbo dev --filter=tc-web
+npm exec turbo dev --filter=tc-web
+npm exec turbo dev --filter=tc-web
 ```
 
 ### Remote Caching

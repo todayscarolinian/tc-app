@@ -1,0 +1,69 @@
+/* Shared TC theme: Tailwind, tokens, fonts and shadcn colours */
+@import "@todayscarolinian/ui/globals.css";
+
+/* Enables Tailwind's "prose" / "prose-*" utilities used to style
+   server-rendered article body HTML (see article-format.ts) so it matches
+   the editor's tiptap-styles.css (lists, headings, code, tables, etc.). */
+@plugin "@tailwindcss/typography";
+
+/* Tokens that exist only in tc-web */
+@theme inline {
+  --color-text-secondary: var(--text-secondary);
+  --color-section-news: var(--section-news);
+  --color-section-campus: var(--section-campus);
+  --color-section-sports: var(--section-sports);
+  --color-section-culture: var(--section-culture);
+  --color-section-opinion: var(--section-opinion);
+  --color-section-research: var(--section-research);
+  --color-success: var(--success);
+  --color-success-strong: var(--success-strong);
+  --color-warning: var(--warning);
+  --color-warning-strong: var(--warning-strong);
+}
+
+:root {
+  --text-secondary: var(--color-tc-gray-700);
+  --section-news: rgb(192, 45, 45);
+  --section-campus: rgb(244, 150, 86);
+  --section-sports: rgb(6, 23, 94);
+  --section-culture: rgb(0, 148, 68);
+  --section-opinion: rgb(145, 136, 121);
+  --section-research: rgb(94, 53, 177);
+  --success: rgb(0, 148, 68);
+  --success-strong: rgb(0, 89, 41);
+  --warning: rgb(255, 147, 30);
+  --warning-strong: rgb(153, 88, 18);
+}
+
+.dark {
+  --text-secondary: var(--color-tc-gray-200);
+  --success: rgb(113, 212, 159);
+  --success-strong: rgb(170, 244, 204);
+  --warning: rgb(255, 212, 165);
+  --warning-strong: rgb(255, 244, 232);
+}
+
+/* Staff sidebar: always the TC-black newsroom rail, in light and dark */
+:root,
+.dark {
+  --sidebar: var(--color-tc-black);
+  --sidebar-foreground: var(--color-tc-gray-100);
+  --sidebar-primary: var(--color-tc-red);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(255, 255, 255, 0.08);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: var(--color-tc-red);
+}
+
+@layer components {
+  /* Kicker / section label — uppercase, tracked out */
+  .tc-kicker {
+    font-family: var(--font-roboto);
+    font-weight: 700;
+    font-size: 0.8125rem;
+    line-height: 1rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+}

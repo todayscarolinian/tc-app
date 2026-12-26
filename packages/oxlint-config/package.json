@@ -1,0 +1,10 @@
+{
+  "name": "@todayscarolinian/oxlint-config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./base": "./base.json",
+    "./next": "./next.json",
+    "./react-internal": "./react-internal.json"
+  }
+}

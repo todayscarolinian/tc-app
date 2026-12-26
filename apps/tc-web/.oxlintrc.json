@@ -1,0 +1,16 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../packages/oxlint-config/next.json"],
+  "overrides": [
+    {
+      "files": ["**/*.test.ts", "**/*.test.tsx"],
+      "plugins": ["vitest"],
+      "rules": {
+        // The Firestore fakes use vi.fn(impl), which infers its type from impl. Several
+        // return the query object they're defined in, so an explicit type parameter
+        // would be self-referential.
+        "vitest/require-mock-type-parameters": "off"
+      }
+    }
+  ]
+}
