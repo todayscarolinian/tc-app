@@ -9,7 +9,7 @@
 ## Install
 
 ```sh
-git clone <tc-app repo URL>
+git clone https://github.com/todayscarolinian/tc-app.git
 cd tc-app
 npm install
 ```
